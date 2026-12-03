@@ -56,7 +56,7 @@
   <link rel="preload" as="image" href="assets/video/hero-poster.webp" media="(min-width: 800px)" fetchpriority="high" />
   <link rel="preload" as="image" href="assets/video/hero-poster-m.webp" media="(max-width: 799px)" fetchpriority="high" />
   <link rel="stylesheet" href="css/tokens.css?v=918f2e46" />
-  <link rel="stylesheet" href="css/style.css?v=fcde5d67" />
+  <link rel="stylesheet" href="css/style.css?v=hp261203" />
 </head>
 <body class="has-top-banner">
 <div class="site-header">
@@ -121,6 +121,13 @@
       <div class="hero-ctas">
       </div>
     </div>
+    <aside class="hero-promo" id="heroPromo" aria-label="Hot Date Special offer" hidden>
+      <button type="button" class="hero-promo-close" aria-label="Close offer">&times;</button>
+      <div class="hero-promo-kicker">Winter offer</div>
+      <div class="hero-promo-title">Hot Date Special</div>
+      <p class="hero-promo-text">Stays from <strong>$99</strong> a night at Hotel E &amp; Art House on select winter dates. Booking opens Dec 4.</p>
+      <a class="hero-promo-link" href="/deals#hot-date">See the offer &rarr;</a>
+    </aside>
     <div class="home-trip-bar">
       <div class="hero-dots">
         <button type="button" class="hero-video-toggle" id="heroVideoToggle" aria-label="Pause background video" aria-pressed="false"><span aria-hidden="true"></span></button>
@@ -444,6 +451,7 @@
 </div>
 
 <script src="js/main.js?v=30c8e6e5"></script>
+<script src="js/hero-promo.js?v=1" defer></script>
 <script src="https://cms.srcsdesign.com/loader.js" data-site="stay-santa-rosa" defer></script>
 <script src="https://cms.srcsdesign.com/agent.js" data-agent="stay-santa-rosa" async></script>
 </body>

@@ -4275,3 +4275,24 @@ h1.hero-eyebrow { font-family: var(--ff-body); }
   .deal-promo-body { padding: 1.5rem 1.3rem 1.6rem; }
   .deal-promo-cta .btn { flex: 1 1 100%; text-align: center; }
 }
+
+/* Home hero: small Hot Date promo, top right */
+.hero-promo { position: absolute; top: calc(var(--nav-h) + 1.1rem); right: 1.6rem; z-index: 6; width: 14rem; background: var(--page); border: 1px solid var(--line); border-top: 3px solid var(--accent); padding: 1rem 1.15rem 1.05rem; box-shadow: 0 12px 30px rgba(17,17,17,0.22); text-shadow: none; opacity: 0; transform: translateY(-8px); transition: opacity 0.35s ease, transform 0.35s ease; }
+.hero-promo[hidden] { display: none; }
+.hero-promo.is-in { opacity: 1; transform: none; }
+.hero-promo-close { position: absolute; top: 0.35rem; right: 0.45rem; width: 1.6rem; height: 1.6rem; border: 0; background: none; font-size: 1.1rem; line-height: 1; color: var(--ink-soft); cursor: pointer; }
+.hero-promo-close:hover, .hero-promo-close:focus-visible { color: var(--contrast); }
+.hero-promo-kicker { font-size: 0.55rem; font-weight: 500; letter-spacing: 0.18em; text-transform: uppercase; color: var(--accent-dim); margin: 0 0 0.3rem; }
+.hero-promo-title { font-family: var(--ff-display); font-size: 1.15rem; line-height: 1.2; color: var(--contrast); margin: 0 1.2rem 0.4rem 0; }
+.hero-promo-text { font-size: 0.78rem; line-height: 1.6; color: var(--text); margin: 0 0 0.6rem; }
+.hero-promo-text strong { color: var(--accent-dim); font-weight: 600; }
+.hero-promo-link { font-size: 0.6rem; font-weight: 500; letter-spacing: 0.16em; text-transform: uppercase; color: var(--merlot); }
+.hero-promo-link:hover { color: var(--gold-dim); }
+@media (max-width: 760px) {
+  .hero-promo { right: 0.75rem; top: calc(var(--nav-h) + 0.5rem); width: 10.5rem; padding: 0.65rem 0.8rem 0.7rem; }
+  .hero-promo-title { font-size: 0.95rem; margin-bottom: 0.25rem; }
+  .hero-promo-text { display: none; }
+  .hero-promo-kicker { font-size: 0; margin-bottom: 0.2rem; }
+  .hero-promo-kicker::after { content: 'From $99 a night'; font-size: 0.55rem; }
+}
+@media (prefers-reduced-motion: reduce) { .hero-promo { transition: none; transform: none; } }
