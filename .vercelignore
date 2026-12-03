@@ -2,3 +2,5 @@ scripts/
 CONTENT-TODO.md
 Claude outputs/
 _unused/
+_scheduled/
+.github/

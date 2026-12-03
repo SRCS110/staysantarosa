@@ -1,0 +1,39 @@
+name: Publish scheduled blog posts
+
+on:
+  schedule:
+    # 15:05 UTC = 7:05 am Pacific (PST); posts go live the morning of their date
+    - cron: '5 15 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish-scheduled
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Publish posts that are due
+        run: python3 scripts/publish-scheduled.py
+
+      - name: Commit and push
+        run: |
+          if [ -z "$(git status --porcelain)" ]; then
+            echo "Nothing to publish today."
+            exit 0
+          fi
+          git config user.name "SSR Scheduler"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A
+          git commit -m "Publish scheduled blog post(s) for $(TZ=America/Los_Angeles date +%Y-%m-%d)"
+          git push
