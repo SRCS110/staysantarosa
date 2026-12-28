@@ -97,8 +97,20 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://staysantarosa.com/blog-sonoma-county-restaurant-week-2027</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://staysantarosa.com/blog-thanksgiving-weekend-santa-rosa</loc>
     <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://staysantarosa.com/blog-visiting-santa-rosa-in-february</loc>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -133,8 +145,14 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://staysantarosa.com/blog-winter-concerts-theater-santa-rosa-2027</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://staysantarosa.com/blog</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
